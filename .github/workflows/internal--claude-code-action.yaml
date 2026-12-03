@@ -129,10 +129,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPOSITORY: ${{ github.repository }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           mkdir -p .review-context
           gh pr view "$PR_NUMBER" --repo "$REPOSITORY" --json title,body,files,headRefName > .review-context/pull-request.json
-          gh pr diff "$PR_NUMBER" --repo "$REPOSITORY" > .review-context/diff.patch
+          # Not gh pr diff: the API refuses diffs over 20000 lines, and the checkout already holds both commits.
+          git diff --no-color --no-ext-diff "${BASE_SHA}...${HEAD_SHA}" > .review-context/diff.patch
 
       - name: Select output schema
         id: schema
