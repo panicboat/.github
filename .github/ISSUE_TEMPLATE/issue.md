@@ -1,7 +1,6 @@
 ---
 name: Issue
 about: 課題と、解決した状態を書く
-title: "feat: "
 ---
 
 ## Background
