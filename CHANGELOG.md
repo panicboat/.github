@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.3.6](https://github.com/panicboat/.github/compare/v0.3.5...v0.3.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* drop the type prefix from the default issue title ([#105](https://github.com/panicboat/.github/issues/105)) ([c5cb325](https://github.com/panicboat/.github/commit/c5cb325c8112fa98865409b7bbe44b70d698d4c2))
+
+
+### Miscellaneous Chores
+
+* **.github/workflows:** update anthropics/claude-code-action action to v1.0.295 ([#100](https://github.com/panicboat/.github/issues/100)) ([fa8a219](https://github.com/panicboat/.github/commit/fa8a2196d5767d2df14bea1185fc0a72bf58bce4))
+* **.github/workflows:** update anthropics/claude-code-action action to v1.0.296 ([#102](https://github.com/panicboat/.github/issues/102)) ([e4bf9da](https://github.com/panicboat/.github/commit/e4bf9da9d213687fc740f8ddf8e42707e89e1840))
+* **.github/workflows:** update aquaproj/aqua-installer action to v4.2.0 ([#108](https://github.com/panicboat/.github/issues/108)) ([6d1895c](https://github.com/panicboat/.github/commit/6d1895c90c47385db8a3e252ffbec0dd861b71f7))
+* **.github/workflows:** update aquaproj/aqua-installer action to v4.2.1 ([#110](https://github.com/panicboat/.github/issues/110)) ([17fb685](https://github.com/panicboat/.github/commit/17fb6858f8aae5a0d336cc4d36d67546c05ac6d3))
+* **.github/workflows:** update googleapis/release-please-action action to v5.0.1 ([#106](https://github.com/panicboat/.github/issues/106)) ([6f36a15](https://github.com/panicboat/.github/commit/6f36a15bb8f49d524b95ba86dcf8c4e7eafe190a))
+* **.github/workflows:** update googleapis/release-please-action digest to 21a2b05 ([#104](https://github.com/panicboat/.github/issues/104)) ([41ded6b](https://github.com/panicboat/.github/commit/41ded6b0ef39b5ccb3e6c69f27993cef797a44ef))
+* **.github/workflows:** update stefanzweifel/git-auto-commit-action action to v7.3.0 ([#109](https://github.com/panicboat/.github/issues/109)) ([74ceed8](https://github.com/panicboat/.github/commit/74ceed894ba94023e64a1441a2e21c2a81636448))
+* **.github/workflows:** update stefanzweifel/git-auto-commit-action action to v7.3.1 ([#111](https://github.com/panicboat/.github/issues/111)) ([6f54c92](https://github.com/panicboat/.github/commit/6f54c92d7169580f74a0f4c9505367f23acc54c4))
+* **.github/workflows:** update zgosalvez/github-actions-ensure-sha-pinned-actions action to v5.0.12 ([#107](https://github.com/panicboat/.github/issues/107)) ([f643841](https://github.com/panicboat/.github/commit/f643841f0f5343aefa40595ef5f916cdf4aaae92))
+
 ## [0.3.5](https://github.com/panicboat/.github/compare/v0.3.4...v0.3.5) (2026-12-04)
 
 
