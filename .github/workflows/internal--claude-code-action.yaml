@@ -188,7 +188,7 @@ jobs:
         id: claude
         if: ${{ steps.token.outcome == 'success' }}
         continue-on-error: true
-        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         env:
           # The action puts the GitHub token in the env, which Bash could read and WebFetch could send out.
           CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: ${{ contains(inputs.tools, 'Bash') && '1' || '' }}
@@ -255,7 +255,7 @@ jobs:
       - name: Run Claude on Bedrock
         id: claude-bedrock
         if: ${{ steps.fallback.outputs.fallback == 'true' }}
-        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         env:
           CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: ${{ contains(inputs.tools, 'Bash') && '1' || '' }}
           AWS_ACCESS_KEY_ID: ${{ steps.aws-bedrock.outputs.aws-access-key-id }}
