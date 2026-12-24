@@ -1,5 +1,37 @@
 # Changelog
 
+## [0.3.6](https://github.com/panicboat/.github/compare/v0.3.5...v0.3.6) (2026-12-24)
+
+
+### Bug Fixes
+
+* drop the type prefix from the default issue title ([#105](https://github.com/panicboat/.github/issues/105)) ([c5cb325](https://github.com/panicboat/.github/commit/c5cb325c8112fa98865409b7bbe44b70d698d4c2))
+
+
+### Miscellaneous Chores
+
+* **.github/workflows:** update actions/create-github-app-token action to v3.5.0 ([#117](https://github.com/panicboat/.github/issues/117)) ([79508ef](https://github.com/panicboat/.github/commit/79508efe9744dfbf5eff2975fa3e4ed36360162c))
+* **.github/workflows:** update anthropics/claude-code-action action to v1.0.295 ([#100](https://github.com/panicboat/.github/issues/100)) ([fa8a219](https://github.com/panicboat/.github/commit/fa8a2196d5767d2df14bea1185fc0a72bf58bce4))
+* **.github/workflows:** update anthropics/claude-code-action action to v1.0.296 ([#102](https://github.com/panicboat/.github/issues/102)) ([e4bf9da](https://github.com/panicboat/.github/commit/e4bf9da9d213687fc740f8ddf8e42707e89e1840))
+* **.github/workflows:** update anthropics/claude-code-action action to v1.0.298 ([#112](https://github.com/panicboat/.github/issues/112)) ([8fac2e5](https://github.com/panicboat/.github/commit/8fac2e57f044f38cc70fd81bf31da3dd0ec5f271))
+* **.github/workflows:** update aquaproj/aqua-installer action to v4.2.0 ([#108](https://github.com/panicboat/.github/issues/108)) ([6d1895c](https://github.com/panicboat/.github/commit/6d1895c90c47385db8a3e252ffbec0dd861b71f7))
+* **.github/workflows:** update aquaproj/aqua-installer action to v4.2.1 ([#110](https://github.com/panicboat/.github/issues/110)) ([17fb685](https://github.com/panicboat/.github/commit/17fb6858f8aae5a0d336cc4d36d67546c05ac6d3))
+* **.github/workflows:** update dependency aqua to v2.66.5 ([#115](https://github.com/panicboat/.github/issues/115)) ([3b96c24](https://github.com/panicboat/.github/commit/3b96c2488c0ddbc84f9dfa39cfb10a3320950776))
+* **.github/workflows:** update dependency aqua to v2.66.6 ([#118](https://github.com/panicboat/.github/issues/118)) ([5710562](https://github.com/panicboat/.github/commit/57105626faa02711a15f87d64ac518aa4e4f08ba))
+* **.github/workflows:** update dependency aqua to v2.66.7 ([#122](https://github.com/panicboat/.github/issues/122)) ([2294b4b](https://github.com/panicboat/.github/commit/2294b4b2959f4543464e473b39e4cc7167d867fb))
+* **.github/workflows:** update googleapis/release-please-action action to v5.0.1 ([#106](https://github.com/panicboat/.github/issues/106)) ([6f36a15](https://github.com/panicboat/.github/commit/6f36a15bb8f49d524b95ba86dcf8c4e7eafe190a))
+* **.github/workflows:** update googleapis/release-please-action action to v5.0.2 ([#113](https://github.com/panicboat/.github/issues/113)) ([19f030d](https://github.com/panicboat/.github/commit/19f030df4259f210594ffd39835074c0b290ccf2))
+* **.github/workflows:** update googleapis/release-please-action action to v5.0.3 ([#114](https://github.com/panicboat/.github/issues/114)) ([204b5d0](https://github.com/panicboat/.github/commit/204b5d0eb318e92823e38287231595f731925abe))
+* **.github/workflows:** update googleapis/release-please-action action to v5.0.4 ([#116](https://github.com/panicboat/.github/issues/116)) ([af90799](https://github.com/panicboat/.github/commit/af90799a8517745bea50dc2cf2484baf9d187325))
+* **.github/workflows:** update googleapis/release-please-action digest to 21a2b05 ([#104](https://github.com/panicboat/.github/issues/104)) ([41ded6b](https://github.com/panicboat/.github/commit/41ded6b0ef39b5ccb3e6c69f27993cef797a44ef))
+* **.github/workflows:** update int128/diff-action action to v2.46.0 ([#119](https://github.com/panicboat/.github/issues/119)) ([e922fdb](https://github.com/panicboat/.github/commit/e922fdb481c1d60f2c2763c7ebb077c926c41307))
+* **.github/workflows:** update int128/kustomize-action action to v1.198.0 ([#120](https://github.com/panicboat/.github/issues/120)) ([ec247d6](https://github.com/panicboat/.github/commit/ec247d65af55ffe6a516d4e900cef1b9cf11e8e7))
+* **.github/workflows:** update int128/wait-for-workflows-action action to v1.115.0 ([#121](https://github.com/panicboat/.github/issues/121)) ([0ade51d](https://github.com/panicboat/.github/commit/0ade51d492415ff7351fa98af11ab750a7f1b9d2))
+* **.github/workflows:** update stefanzweifel/git-auto-commit-action action to v7.3.0 ([#109](https://github.com/panicboat/.github/issues/109)) ([74ceed8](https://github.com/panicboat/.github/commit/74ceed894ba94023e64a1441a2e21c2a81636448))
+* **.github/workflows:** update stefanzweifel/git-auto-commit-action action to v7.3.1 ([#111](https://github.com/panicboat/.github/issues/111)) ([6f54c92](https://github.com/panicboat/.github/commit/6f54c92d7169580f74a0f4c9505367f23acc54c4))
+* **.github/workflows:** update zgosalvez/github-actions-ensure-sha-pinned-actions action to v5.0.12 ([#107](https://github.com/panicboat/.github/issues/107)) ([f643841](https://github.com/panicboat/.github/commit/f643841f0f5343aefa40595ef5f916cdf4aaae92))
+* Remove specs ([#103](https://github.com/panicboat/.github/issues/103)) ([917154d](https://github.com/panicboat/.github/commit/917154df7e078317a20eaea4f803dfb3c7ae45d1))
+
 ## [0.3.5](https://github.com/panicboat/.github/compare/v0.3.4...v0.3.5) (2026-12-04)
 
 
