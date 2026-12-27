@@ -72,14 +72,14 @@ jobs:
 
       - name: Build head manifests
         id: kustomize-head
-        uses: int128/kustomize-action@4a9cdda0e7226703ee849b2494516ea0fc58d0c7 # v1.198.0
+        uses: int128/kustomize-action@35ad15e76e3526813f382df10f187eedb6d0083f # v1.199.0
         with:
           kustomization: ${{ inputs.kustomization-directory }}/kustomization.yaml
           write-individual-files: true
 
       - name: Build base manifests
         id: kustomize-base
-        uses: int128/kustomize-action@4a9cdda0e7226703ee849b2494516ea0fc58d0c7 # v1.198.0
+        uses: int128/kustomize-action@35ad15e76e3526813f382df10f187eedb6d0083f # v1.199.0
         with:
           base-directory: base
           kustomization: ${{ inputs.kustomization-directory }}/kustomization.yaml
