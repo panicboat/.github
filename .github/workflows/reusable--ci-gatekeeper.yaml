@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Wait for other workflows
-        uses: int128/wait-for-workflows-action@9751b600f645837c65c7de74a4e90aab28290bf0 # v1.116.0
+        uses: int128/wait-for-workflows-action@16771d82e477f9d70adfe5bfe0b1197b01864aac # v1.117.0
         with:
           max-timeout-seconds: 1800
           exclude-workflow-names: ${{ inputs.exclude-workflow-names }}
